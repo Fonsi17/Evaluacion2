@@ -1,0 +1,34 @@
+## Este es un comentario de una linea en NOVA
+
+#*
+  Este es un comentario
+  de multiples lineas
+*#
+
+## --- Tipos de datos ---
+
+nova entero edad <- 22;
+nova decimal promedio <- 9.5;
+nova letra inicial <- 'A';
+nova cadena nombre <- "Carlos";
+nova logico aprobado <- verdad;
+
+## --- Impresion en pantalla ---
+
+mostrar "=== Datos del estudiante ===";
+mostrar nombre;
+mostrar edad;
+mostrar promedio;
+mostrar inicial;
+mostrar aprobado;
+
+## --- Expresiones aritmeticas ---
+
+nova entero suma <- 10 + 5;
+nova entero resultado <- (20 - 4) * 2;
+nova decimal cociente <- 10.0 / 4;
+
+mostrar "=== Operaciones ===";
+mostrar suma;
+mostrar resultado;
+mostrar cociente;
